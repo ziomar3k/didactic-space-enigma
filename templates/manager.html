@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LeonardCOM Manager Sign-Up</title>
+  <script src="{{url_for('static', filename='js/js.js')}}"></script>
+  <script src="{{url_for('static', filename='js/script.js')}}"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/manager.css')}}">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+  <div class="middle">
+    <div class="left">
+      <div class="lefty">
+        <center><img src="{{url_for('static', filename='New Project.png')}}" alt='Official logo' width='500px' height='250px'></center>
+      <center><h1>Managerial<br>Account Creation</h1></center>
+        <center><a href="{{ url_for('admin') }}">Admin Configuration</a>
+      </h4>
+      </span>
+      </div>
+    </div>
+
+        <div class="right">
+            {% if error %}
+            <p>{{ error }}</p>
+            {% endif %}
+          <form method="POST">
+              <h6>Sign Up</h6>
+              <p><a href="{{ url_for('login') }}">Back to login page</a></p>
+              <div class="inputs">
+                <input type="text" id="adminusername" name="adminusername" placeholder="Admin Username.." required>
+                  <br>
+                      <input type="password" id="adminpasswordinput-(showpassword)" name="adminpassword" placeholder="Admin Password.." required>
+                      Show Password:<input class="widelookincheckbox" type="checkbox" onclick="passwordexposed()"><br>
+                  <input type="text" id="username" name="username" placeholder="Username.." required>
+                  <br>
+                      <input type="password" id="passwordinput-(showpassword)" name="password" placeholder="Password.." required>
+                      Show Password:<input class="widelookincheckbox" type="checkbox" onclick="passwordexpose()"><br>
+                  <input type="text" id="yourcompany" name="yourcompany" placeholder="Your Company..." required><br><br>
+                  <select id="level" name="level" required disabled>
+                  <option value="Manager">Manager</option>
+                  </select>
+                  </div>
+              <br>
+              <input type="submit" value="Sign Up">

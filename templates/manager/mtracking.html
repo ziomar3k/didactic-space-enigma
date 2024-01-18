@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Track your attendance</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/managertrack.css')}}">
+        <header class="headerleonard">
+            <a href="{{ url_for('valid') }}">
+              <img src="{{url_for('static', filename='New Project.png')}}" alt='Official logo'> 
+                <nav>
+                  <ul>
+                      <li><a href="{{ url_for ('valid') }}">Back to main page</a></li>
+                  </ul>
+              </nav>
+        
+          </header>
+</head>
+<body>
+  <div class="container">
+    <center><h1>Track Your Attendance</h1></center><br>
+    <center><h2 class="{% if percentage == -1 %}n/a{% elif percentage >= 95 %}green{% elif percentage >= 85 %}orange{% else %}red{% endif %}">
+      {% if percentage == -1 %}N/A{% else %}{{ percentage }}%{% endif %}
+    </h2></center>
+    <center>
+      {% if entries %}
+      <table>
+        <tr>
+          <th>User</th>
+          <th>Attendance</th>
+          <th>Authorisation</th>
+          <th>Date</th>
+          <th>Reason</th>
+        </tr>
+        {% for row in entries %}
+        <tr>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>{{ row[4] }}</td>
+            <td>{{ row[5] }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+      {% else %}
+      <table>
+        <tr>
+          <th>User</th>
+          <th>Attendance</th>
+          <th>Authorisation</th>
+          <th>Date</th>
+          <th>Reason</th>
+        </tr>
+        <tr>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+        </tr>
+      </table>
+      {% endif %}
+    </table></center><br><br>
+    </div>
+    <footer class="footerleonard">
+      <img src="{{url_for('static', filename='New Project.png')}}" class="goodboyclass">
+      <center><h1><a href="{{ url_for ('about')}}">Learn more about us</h1></a></center>
+    <center><a href="https://sites.google.com/oakspark.redbridge.sch.uk/e-book-mr-asuoha/home"><img src='https://bemysocial.com/wp-content/uploads/2021/10/unnamed-1.png' alt='Official logo' width='100px' height='50px'></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://sites.google.com/oakspark.redbridge.sch.uk/alevelebookbyomarismail/home"><img src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/640px-Coca-Cola_logo.svg.png' alt='Official logo' width='100px' height='50px'></a></center>
+    <br><center><p>© 2023 LeonardCOM, Inc. All rights reserved.</p></center>
+    <a href="https://facebook.com"><img src="{{url_for('static', filename='Facebook.png')}}" alt='Official logo' width='100px' height='50px' class="fcbk"></a>
+    <a href="https://youtube.com"><img src="{{url_for('static', filename='Youtube.png')}}" alt='Official logo' width='100px' height='50px' class="yt"></a>
+    <a href="https://isaaccomputerscience.org"><img src="{{url_for('static', filename='Isaac.png')}}" alt='Official logo' width='100px' height='50px' class="isaac"></a>
+    <a href="https://instagram.com"><img src="{{url_for('static', filename='Insta.png')}}" alt='Official logo' width='100px' height='50px' class="insta"></a>
+    </footer>
+  </body>
+  
+</html>

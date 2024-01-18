@@ -2,7 +2,7 @@
 <html>
 <head>
   <title>LeonardCOM Sign-Up</title>
-  <script src="{{url_for('static', filename='js/script.js')}}"></script>
+  <script src="{{url_for('static', filename='js/js.js')}}"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
   <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/signup.css')}}">
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
@@ -11,11 +11,10 @@
 </head>
 
 <body>
-  <div class="cheese">
-    <div class="gouda">
-      <div class="swiss">
-        <a href='#'>
-        <center><img src='https://lh3.googleusercontent.com/drive-viewer/AITFw-ybRaLrYk-2Ihau1VS-nlmO98qyCExJ_tyVMUFSoJ3weuJxB6EGtOp6onKf6oSzROncTo79xB_rnotpaA-Q5bGzk0QFVA=s2560' alt='Official logo' width='500px' height='250px'></center>
+  <div class="middle">
+    <div class="left">
+      <div class="lefty">
+        <center><img src="{{url_for('static', filename='New Project.png')}}" alt='Official logo' width='500px' height='250px'></center>
       </a>
       <center><h1>Account Creation</h1></center>
       <center><h2>It's quick and easy</h2></center>
@@ -25,12 +24,13 @@
       </div>
     </div>
 
-        <div class="feta">
+        <div class="right">
             {% if error %}
             <p>{{ error }}</p>
             {% endif %}
           <form method="POST">
               <h6>Sign Up</h6>
+              <p><a href="{{ url_for('login') }}">Back to login page</a></p>
               <div class="inputs">
                   <input type="text" id="username" name="username" placeholder="Username.." required>
                   <br>
@@ -39,10 +39,10 @@
                       
                   <input type="text" id="employee_reference" name="employee_reference" placeholder="Reference (provided by your company)..." required><br><br>
                   Level:</br>
-                  <select id="level" name="level" required>
+                  <select id="level" name="level" required disabled>
                   <option value="Employee">Employee</option>
                   </select>
                   </div><br></br>
-                  <p>Are you a manager? <a href="{{ url_for('admin') }}">Click here.</a></p>
+                  <p>Are you a manager? <a href="{{ url_for('manager') }}">Click here.</a></p>
               <br>
               <input type="submit" value="Sign Up">

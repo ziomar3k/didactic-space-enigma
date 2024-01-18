@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LeonardCOM</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/dashboard.css')}}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <header class="headerleonard">
+      <a href="{{ url_for('valid') }}">
+        <img src="{{url_for('static', filename='New Project.png')}}" alt='Official logo'> 
+          <nav>
+            <ul>
+                <li><a href="{{ url_for ('tend') }}">Main attendance</a></li>
+                <li><a href="{{ url_for('display', username=username) if username else url_for('display') }}">Tracking History</a></li>
+                <li><a href="{{ url_for ('accset') }}">Account Info</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body>
+    {% if username %}
+    <center><h2>Welcome, {{username}}</h2></center>
+    <center><h3>Take a look around:</h3></center>
+    <center><a href="{{ url_for('tend') }}" class="top">Main Attendance</a></center>
+    <center><a href="{{ url_for('display', username=username) if username else url_for('display') }}" class="top">Tracking History</a></center>
+    <center><a href="{{ url_for('accset') }}" class="top">Explore Account Info</a></center>
+    {% elif not username %}
+    <br><br><br><br><br><br><br><center><h3>User not found or not logged in.</h3></center>
+    <center><p>Version: 1.0.5</p></center><br><br><br><br><br><br><br><br>
+    {% endif %}
+    <footer class="footerleonard">
+      <img src="{{url_for('static', filename='New Project.png')}}" class="goodboyclass">
+      <center><h1><a href="{{ url_for ('about')}}">Learn more about us</h1></a></center>
+    <center><a href="https://sites.google.com/oakspark.redbridge.sch.uk/e-book-mr-asuoha/home"><img src='https://bemysocial.com/wp-content/uploads/2021/10/unnamed-1.png' alt='Official logo' width='100px' height='50px'></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://sites.google.com/oakspark.redbridge.sch.uk/alevelebookbyomarismail/home"><img src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/640px-Coca-Cola_logo.svg.png' alt='Official logo' width='100px' height='50px'></a></center>
+    <br><center><p>© 2023 LeonardCOM, Inc. All rights reserved.</p></center>
+    <a href="https://facebook.com"><img src="{{url_for('static', filename='Facebook.png')}}" alt='Official logo' width='100px' height='50px' class="fcbk"></a>
+    <a href="https://youtube.com"><img src="{{url_for('static', filename='Youtube.png')}}" alt='Official logo' width='100px' height='50px' class="yt"></a>
+    <a href="https://isaaccomputerscience.org"><img src="{{url_for('static', filename='Isaac.png')}}" alt='Official logo' width='100px' height='50px' class="isaac"></a>
+    <a href="https://instagram.com"><img src="{{url_for('static', filename='Insta.png')}}" alt='Official logo' width='100px' height='50px' class="insta"></a>
+    </footer>
+</body>
+</html>

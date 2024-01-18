@@ -1,0 +1,145 @@
+body {
+    background-image: url("https://i.pinimg.com/originals/09/7f/2a/097f2a268bd6cf5f2c7ca8a62b2c8d24.gif");
+    background-size: cover;
+    min-height: 100%;
+    color: white;
+    margin: 0;
+    padding: 0;
+    position:absolute;
+  }
+  
+  .middle {
+      margin: 0 auto;
+      width: 80%;
+      background-color: #000000;
+      border-radius: 100px;
+      overflow: hidden;
+      display: flex;
+      flex: 1 1 100%;
+      align-items: stretch;
+      justify-content: space-between;
+      box-shadow: 0 0 20px 6px #FFFFFF;
+      margin-top: 100px;
+    }
+    @media (max-width: 980px) {
+      .middle {
+        flex-flow: wrap;
+        text-align: center;
+        align-content: center;
+        align-items: center;
+      }
+    }
+    .middle div {
+      height: auto;
+    }
+    .middle .left {
+      color: #FFFFFF;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-image: url("https://static.wixstatic.com/media/da31b6_39679371fee0426e9fc107364c24fd85~mv2.gif");
+    }
+    .middle .left .lefty {
+      padding: 30px;
+      width: 100%;
+      height: 100%;
+      background: #00003Cad;
+      color: #FFFFFF;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+    h1 {
+      color: white;
+    }
+    h2 {
+      color: white;
+    }
+    h4 {
+      color: white
+    }
+    .middle .left .lefty h1 {
+      font-size: 6.4vmax;
+      line-height: 1;
+      font-weight: 900;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      opacity: 7;
+    }
+    .middle .left .lefty span p {
+      margin-top: 30px;
+      font-weight: 900;
+      color: white;
+    }
+    .middle .left .lefty span a {
+      background: #FFFFFF;
+      color: #FFFFFF;
+      margin-top: 10px;
+      padding: 14px 50px;
+      border-radius: 100px;
+      display: inline-block;
+      box-shadow: 0 3px 6px 1px #FFFFFF;
+    }
+    .middle .left .lefty span a:last-child {
+      background: #1dcaff;
+      margin-left: 30px;
+    }
+    .middle .right {
+      padding: 40px;
+      overflow: hidden;
+    }
+    @media (max-width: 980px) {
+      .middle .right {
+        width: 100%;
+      }
+    }
+    .middle .right h5 {
+      font-size: 6vmax;
+      line-height: 0;
+    }
+    .middle .right p {
+      font-size: 14px;
+      color: #FFFFFF;
+    }
+    .middle .right .inputs {
+      overflow: hidden;
+    }
+    .middle .right input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 25px;
+      font-size: 16px;
+      border: none;
+      outline: none;
+      border-bottom: 2px solid #FFFFFF;
+      color: #ffffffcb;
+    }
+
+    .middle .right button {
+      float: right;
+      color: #fff;
+      font-size: 16px;
+      padding: 12px 35px;
+      border-radius: 50px;
+      display: inline-block;
+      border: 0;
+      outline: 0;
+    }
+  
+     .widelookincheckbox {
+       width: 5% !important;
+       transform: translate(20px, -15px)
+        }
+  
+     placeholder {
+      color: #ffffffcb;
+    }
+    .inputs {
+      color: #ffffffcb;
+    }
+    h6 {
+      color: #ffffffcb;
+    }
+
+
+    select:disabled {
+      color: #000000;
+    }

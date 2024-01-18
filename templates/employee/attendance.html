@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Main Attendance</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/attendance.css')}}">
+</head>
+<body>
+    <header class="headerleonard">
+        <a href="{{ url_for ('valid') }}">
+          <img src="{{url_for('static', filename='New Project.png')}}" alt='Official logo' width='75px'> 
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for ('valid') }}">Back to Main Page</a></li>
+                </ul>
+            </nav>       
+    </header>
+    <div class="container">
+      {% if username %}
+      <center><h1>Welcome {{ username }}! How's the attendance looking?</h1></center><br>
+      </div>
+      <center><div class="inputs">
+        {% if error %}
+        <h3>{{ error }}</h3>
+        {% endif %}
+          <form method="POST" action="/tend">
+            <center><select id="attendancestatus" name="attendancestatus" required>
+              <option value="--">--</option>
+              <option value="Present">Present</option>
+              <option value="Absent">Absent</option>
+            </select>
+          <input type="submit" id="submittance" value="Submit"></center>
+        </div> </center>
+          </form><br><br><br><br>
+      {% elif not username %}
+      <br><br><br><br><br><br><br><center><h3>User not found or not logged in.</h3></center>
+      <center><p>Version: 1.0.5</p></center><br><br><br><br><br><br><br><br>
+      {% endif %}
+        </div>
+    </body>
+          <footer class="footerleonard">
+            <img src="{{url_for('static', filename='New Project.png')}}" class="goodboyclass">
+            <center><h1><a href="{{ url_for ('about')}}">Learn more about us</h1></a></center>
+          <center><a href="https://sites.google.com/oakspark.redbridge.sch.uk/e-book-mr-asuoha/home"><img src='https://bemysocial.com/wp-content/uploads/2021/10/unnamed-1.png' alt='Official logo' width='100px' height='50px'></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://sites.google.com/oakspark.redbridge.sch.uk/alevelebookbyomarismail/home"><img src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/640px-Coca-Cola_logo.svg.png' alt='Official logo' width='100px' height='50px'></a></center>
+          <br><center><p>© 2023 LeonardCOM, Inc. All rights reserved.</p></center>
+          <a href="https://facebook.com"><img src="{{url_for('static', filename='Facebook.png')}}" alt='Official logo' width='100px' height='50px' class="fcbk"></a>
+          <a href="https://youtube.com"><img src="{{url_for('static', filename='Youtube.png')}}" alt='Official logo' width='100px' height='50px' class="yt"></a>
+          <a href="https://isaaccomputerscience.org"><img src="{{url_for('static', filename='Isaac.png')}}" alt='Official logo' width='100px' height='50px' class="isaac"></a>
+          <a href="https://instagram.com"><img src="{{url_for('static', filename='Insta.png')}}" alt='Official logo' width='100px' height='50px' class="insta"></a>
+          </footer>
+  </body>
+  
+</html>

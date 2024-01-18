@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Absence</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/mreasoning.css')}}">
+</head>
+<body>
+    <header class="headerleonard">
+        <a href="{{ url_for ('valid') }}">
+          <img src="{{url_for('static', filename='New Project.png')}}" alt='Official logo' width='75px'> 
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for ('valid') }}">Back to Main Page</a></li>
+                </ul>
+            </nav>       
+    </header>
+    <div class="container">
+        <center><h1>What's the reason for this absence?</h1></center><br>
+        <center><h3>⚠DISCLAIMER! Falsified reasons for absence is a dismissable offence.</h3><h4>Managerial absences are taken very seriously.</h4></center>
+    </div>
+      <center><div class="inputs">
+        {% if error %}
+        <p>{{ error }}</p>
+        {% endif %}
+          <form method="POST" action="/mreasoning">
+            <input type="text" id="reason" name="reason" placeholder="Reason..." required>
+          <input type="submit" id="submittance" value="Submit"></center>
+        </div> </center>
+          </form><br><br><br><br>
+          <footer class="footerleonard">
+            <img src="{{url_for('static', filename='New Project.png')}}" class="goodboyclass">
+            <center><h1><a href="{{ url_for ('about')}}">Learn more about us</h1></a></center>
+          <center><a href="https://sites.google.com/oakspark.redbridge.sch.uk/e-book-mr-asuoha/home"><img src='https://bemysocial.com/wp-content/uploads/2021/10/unnamed-1.png' alt='Official logo' width='100px' height='50px'></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://sites.google.com/oakspark.redbridge.sch.uk/alevelebookbyomarismail/home"><img src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/640px-Coca-Cola_logo.svg.png' alt='Official logo' width='100px' height='50px'></a></center>
+          <br><center><p>© 2023 LeonardCOM, Inc. All rights reserved.</p></center>
+          <a href="https://facebook.com"><img src="{{url_for('static', filename='Facebook.png')}}" alt='Official logo' width='100px' height='50px' class="fcbk"></a>
+          <a href="https://youtube.com"><img src="{{url_for('static', filename='Youtube.png')}}" alt='Official logo' width='100px' height='50px' class="yt"></a>
+          <a href="https://isaaccomputerscience.org"><img src="{{url_for('static', filename='Isaac.png')}}" alt='Official logo' width='100px' height='50px' class="isaac"></a>
+          <a href="https://instagram.com"><img src="{{url_for('static', filename='Insta.png')}}" alt='Official logo' width='100px' height='50px' class="insta"></a>
+          </footer>
+  </body>
+  
+</html>

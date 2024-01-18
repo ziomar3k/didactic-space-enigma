@@ -8,3 +8,4 @@ const toggleUsernameButton = document.getElementById("changeusernamebutton");
             usernameField.style.display = "none";
         }
     });
+

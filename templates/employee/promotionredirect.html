@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="refresh" content="3;url={{ url_for('login', username=username) }}">
+    <title>Redirecting...</title>
+        <script src="{{url_for('static', filename='js/PLOP.js')}}"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/redirect template.css')}}">
+</head>
+<body>
+  <div class="container">
+    <center><h1>Account Promoted! Please login with your new credentials. Congrats!!<br>Redirecting...</h1></center><br><br><br><br><br><br><br>
+  </div>
+  <footer class="footerleonard">
+    <img src="{{url_for('static', filename='New Project.png')}}" class="goodboyclass">
+    <center><h1><a href="{{ url_for ('about')}}">Learn more about us</h1></a></center>
+  <center><a href="https://sites.google.com/oakspark.redbridge.sch.uk/e-book-mr-asuoha/home"><img src='https://bemysocial.com/wp-content/uploads/2021/10/unnamed-1.png' alt='Official logo' width='100px' height='50px'></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://sites.google.com/oakspark.redbridge.sch.uk/alevelebookbyomarismail/home"><img src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/640px-Coca-Cola_logo.svg.png' alt='Official logo' width='100px' height='50px'></a></center>
+  <br><center><p>© 2023 LeonardCOM, Inc. All rights reserved.</p></center>
+  <a href="https://facebook.com"><img src="{{url_for('static', filename='Facebook.png')}}" alt='Official logo' width='100px' height='50px' class="fcbk"></a>
+  <a href="https://youtube.com"><img src="{{url_for('static', filename='Youtube.png')}}" alt='Official logo' width='100px' height='50px' class="yt"></a>
+  <a href="https://isaaccomputerscience.org"><img src="{{url_for('static', filename='Isaac.png')}}" alt='Official logo' width='100px' height='50px' class="isaac"></a>
+  <a href="https://instagram.com"><img src="{{url_for('static', filename='Insta.png')}}" alt='Official logo' width='100px' height='50px' class="insta"></a>
+  </footer>
+  </body>
+  
+</html>

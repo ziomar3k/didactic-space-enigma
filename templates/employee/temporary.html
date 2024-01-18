@@ -1,0 +1,37 @@
+    {% if entries %}
+      <table>
+        <tr>
+          <th>User</th>
+          <th>Attendance</th>
+          <th>Authorisation</th>
+          <th>Date</th>
+          <th>Reason</th>
+        </tr>
+        {% for row in entries %}
+        <tr>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>{{ row[4] }}</td>
+            <td>{{ row[5] }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+      {% else %}
+      <table>
+        <tr>
+          <th>User</th>
+          <th>Attendance</th>
+          <th>Authorisation</th>
+          <th>Date</th>
+          <th>Reason</th>
+        </tr>
+        <tr>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+        </tr>
+      </table>
+      {% endif %}

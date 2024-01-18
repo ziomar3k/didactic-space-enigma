@@ -1,0 +1,5 @@
+digraph "classes" {
+rankdir=BT
+charset="utf-8"
+"ewing.Mole" [color="black", fontcolor="black", label=<{Mole|appear_time<br ALIGN="LEFT"/>visible : bool<br ALIGN="LEFT"/>x<br ALIGN="LEFT"/>y<br ALIGN="LEFT"/>|appear()<br ALIGN="LEFT"/>disappear()<br ALIGN="LEFT"/>}>, shape="record", style="solid"];
+}

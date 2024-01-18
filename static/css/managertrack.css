@@ -1,0 +1,156 @@
+.headerleonard {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #9b9b9b79;
+    color: #fff;
+    padding: 10px 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .headerleonard img {
+    width: 100px;
+    margin-left: 30px;
+  }
+  
+  .headerleonard ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+  }
+  
+  .headerleonard li {
+    margin-right: 20px;
+  }
+  
+  .headerleonard a {
+    font-family: fantasy;
+    font-size: 2vmax;
+    text-decoration: none;
+    color: #fff;
+  }
+
+body {
+    background-image: url("https://static.wixstatic.com/media/da31b6_39679371fee0426e9fc107364c24fd85~mv2.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100%;
+    color: #FFFFFF;
+    padding: 0;
+    position: absolute;
+  }
+
+  .container h1 {
+    margin-top: 15%;
+    font-size: 3vmax;
+    color: #FFFFFF;
+  }
+
+  .container h2 {
+    font-size: 3vmax;
+    font-weight: bold;
+  }
+
+  .container p {
+    font-size: 2vmax;
+    font-weight: bold;
+  }
+  .container table {
+    width: 1300px;
+    border-radius: 10px;
+ }
+
+ .container th {
+    background-color: #270000bd;
+    color: white;
+    font-weight: bolder;
+    border-radius: 10px;
+ }
+
+ .container td {
+    background-color: #270000bd;
+    color: white;
+    font-weight: bold !important;
+    opacity: 7;
+    border-radius: 10px;
+  }
+
+  .green {
+    color: green;
+}
+
+.orange {
+    color: yellow;
+}
+
+.red {
+    color: red;
+}
+
+
+  footer .goodboyclass {
+    width: 300px;
+    position: absolute;
+    margin-left: 100px;
+    left: 0;
+  }
+  
+  footer {
+    background-color: #270000bd;
+    height: 15%;
+  }
+  
+  footer a {
+    color: #fff;
+  }
+
+  footer p {
+    color: #fff;
+  }
+
+  .insta {
+    position: absolute;
+    display: flex;
+    right: 0;
+    top: 83%;
+    margin-right: 4%;
+    width: 5%;
+    border-radius: 50px;
+    
+  }
+  
+  .yt {
+    position: absolute;
+    display: flex;
+    right: 0;
+    top: 83%;
+    margin-right: 12%;
+    width: 5%;
+    border-radius: 50px;
+  }
+  
+  .fcbk {
+    position: absolute;
+    right: 0;
+    display: flex;
+    top: 83%;
+    width: 5%;
+    margin-right: 20%;
+    border-radius: 50px;
+  }
+  
+  .isaac {
+    position: absolute;
+    right: 0;
+    display: flex;
+    top: 84.5%;
+    width: 5%;
+    margin-right: 28%;
+    border-radius: 50px;
+  }
