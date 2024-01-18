@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Main Attendance</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/attendance.css')}}">
+</head>
+<body>
+    <header class="headerleonard">
+        <a href='#'>
+          <img src='https://lh3.googleusercontent.com/drive-viewer/AITFw-ybRaLrYk-2Ihau1VS-nlmO98qyCExJ_tyVMUFSoJ3weuJxB6EGtOp6onKf6oSzROncTo79xB_rnotpaA-Q5bGzk0QFVA=s2560' alt='Official logo' width='75px'> 
+            <nav>
+                <ul>
+                    <li><a href="{{ url_for ('valid') }}">Back to Main Page</a></li>
+                <!-- Add more list items as needed -->
+                </ul>
+            </nav>       
+    </header>
+        <center><h1>What's the reason for this absence?</h1></center><br>
+        <center><h3>⚠DISCLAIMER! Falsified reasons for absence is a dismissable offence.</h3><h4> Cheaters never get far.</h4></center>
+      <center><div class="inputs">
+        {% if error %}
+        <p>{{ error }}</p>
+        {% endif %}
+          <form method="POST" action="/reasoning">
+            <input type="text" id="reason" name="reason" placeholder="Reason..." required>
+          <input type="submit" id="submittance" value="Submit"></center>
+        </div> </center>
+          </form><br><br><br><br>
+          <footer class="footer">
+              <div class="waves">
+                <div class="wave" id="wave1"></div>
+                <div class="wave" id="wave2"></div>
+                <div class="wave" id="wave3"></div>
+                <div class="wave" id="wave4"></div>
+              </div>
+            <ul class="menu">
+              <li class="menu__item"><a class="menu__link" href="{{ url_for('about') }}">About us</a></li>
+        
+            </ul>
+            <p>&copy;Template by Nadine Coehlo | All Rights Reserved</p>
+          </footer>
+          <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+          <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  </body>
+  
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LeonardCOM Login</title>
+    <script src="{{url_for('static', filename='js/js.js')}}"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/login.css')}}">
+</head>
+	<a href='#'> 
+	  <img src='https://lh3.googleusercontent.com/drive-viewer/AITFw-ybRaLrYk-2Ihau1VS-nlmO98qyCExJ_tyVMUFSoJ3weuJxB6EGtOp6onKf6oSzROncTo79xB_rnotpaA-Q5bGzk0QFVA=s2560' alt='Official logo' width='150px' height='100px' gouda="-200px"> 
+	</a>
+<body>
+  <div class="cheese">
+    <div class="gouda">
+      <div class="swiss">
+      <center><h1>Attendance time.</h1></center>
+      <h2>Check it out:</h2>
+      <center><h4>This is where you put login details to access other stuff. It's pretty cool.</center>
+        <center><br><a href="https://sites.google.com/oakspark.redbridge.sch.uk/e-book-mr-asuoha/home"><img src='https://bemysocial.com/wp-content/uploads/2021/10/unnamed-1.png' alt='Official logo' width='100px' height='50px'></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://sites.google.com/oakspark.redbridge.sch.uk/alevelebookbyomarismail/home"><img src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/640px-Coca-Cola_logo.svg.png' alt='Official logo' width='100px' height='50px'></a></center>
+      </h4>
+      </span>
+      </div>
+    </div>
+
+        <div class="feta">
+            {% if error %}
+            <p>{{ error }}</p>
+            {% endif %}
+          <form method="POST" onsubmit="return validateLogin()">
+              <h6>Login</h6>
+              <p>Don't have an account? <a href="{{ url_for('signup') }}">Creat Your Account</a> it takes less than a minute</p>
+              <div class="inputs">
+                  <input type="text" id="username" name="username" placeholder="Username.." required>
+                  <br>
+                      <input type="password" id="passwordinput-(showpassword)" name="password" placeholder="Password.." required>
+                      Show Password:<input class="widelookincheckbox" type="checkbox" onclick="passwordexpose()"><br></br>
+                  Level:</br>
+                  <select name="level" required>
+                      <option value="Employee">Employee</option>
+                      <option value="Manager">Manager</option>
+                  </select>
+              </div>
+              <div class="remember">
+                <input type="checkbox" id="remember_checkbox">
+                <label for="remember-checkbox">Remember me:</label>
+              <input type="submit" value="Login">

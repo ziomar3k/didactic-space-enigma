@@ -1,0 +1,100 @@
+selector {
+    width: 50%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  
+  
+  body {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' version='1.1' xmlns:xlink='http://www.w3.org/1999/xlink' xmlns:svgjs='http://svgjs.com/svgjs' width='2160' height='3000' preserveAspectRatio='none' viewBox='0 0 1920 1080'%3e%3cg mask='url(%26quot%3b%23SvgjsMask1009%26quot%3b)' fill='none'%3e%3crect width='1920' height='1080' x='0' y='0' fill='rgba(4%2c 4%2c 4%2c 1)'%3e%3c/rect%3e%3cpath d='M1273.0249261748772-16.68426353459358L1294.0976850581962 154.93958500433428 1465.721533597124 133.8668261210153 1444.648774713805-37.75702241791255z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float2'%3e%3c/path%3e%3cpath d='M780.1528806895867 36.53894418553804L1058.3035406069196 217.54920553033872 1078.5398752545505-71.84386252456693z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float2'%3e%3c/path%3e%3cpath d='M1053.81%2c995.281C1095.663%2c993.756%2c1128.208%2c962.112%2c1147.644%2c925.014C1165.574%2c890.791%2c1163.964%2c851.721%2c1147.278%2c816.875C1127.489%2c775.551%2c1099.426%2c733.355%2c1053.81%2c729.062C1001.864%2c724.174%2c948.151%2c749.64%2c923.939%2c795.858C900.986%2c839.672%2c920.339%2c890.867%2c947.331%2c932.315C971.449%2c969.349%2c1009.644%2c996.891%2c1053.81%2c995.281' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float1'%3e%3c/path%3e%3cpath d='M1608.7894647609853 619.9130523480617L1316.8335070898495 714.7752934279544 1411.6957481697423 1006.7312510990903 1703.651705840878 911.8690100191975z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float1'%3e%3c/path%3e%3cpath d='M1690.490724820942 675.8309245222592L1873.4346282348502 781.4536364048801 1796.1134367035627 492.88702110835106z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M1415.578291800712 392.53080077753674L1121.612937475496 279.6880737056436 1302.7355647288189 686.4961551027527z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float1'%3e%3c/path%3e%3c/g%3e%3cdefs%3e%3cmask id='SvgjsMask1009'%3e%3crect width='1920' height='1080' fill='white'%3e%3c/rect%3e%3c/mask%3e%3cstyle%3e %40keyframes float1 %7b 0%25%7btransform: translate(0%2c 0)%7d 50%25%7btransform: translate(-10px%2c 0)%7d 100%25%7btransform: translate(0%2c 0)%7d %7d .triangle-float1 %7b animation: float1 5s infinite%3b %7d %40keyframes float2 %7b 0%25%7btransform: translate(0%2c 0)%7d 50%25%7btransform: translate(-5px%2c -5px)%7d 100%25%7btransform: translate(0%2c 0)%7d %7d .triangle-float2 %7b animation: float2 4s infinite%3b %7d %40keyframes float3 %7b 0%25%7btransform: translate(0%2c 0)%7d 50%25%7btransform: translate(0%2c -10px)%7d 100%25%7btransform: translate(0%2c 0)%7d %7d .triangle-float3 %7b animation: float3 6s infinite%3b %7d %3c/style%3e%3c/defs%3e%3c/svg%3e");
+  }
+  
+  .login-form {
+    width: 200px;
+    overflow: hidden;
+    margin: 20px 0 0 450px;
+    padding: 80px;
+    background: #08ffd1;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .login-form input[type="text"],
+  .login-form input[type="password"] {
+    width: 50%;
+    max-width: 10px;
+    padding: 10px;
+    margin: 10px;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #08ffd1;
+    padding: 20px;
+  }
+  
+  label {
+    color: #08ffd1;
+    font-size: 17px;
+  }
+  
+  #Uname {
+    width: 300px;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+    padding-left: 8px;
+  }
+  
+  #Pass {
+    width: 300px;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+    padding-left: 8px;
+  }
+  
+  #log {
+    width: 300px;
+    height: 30px;
+    border: none;
+    border-radius: 17px;
+    padding-left: 7px;
+    color: #000000;
+  }
+  
+  span {
+    color: white;
+    font-size: 17px;
+  }
+  
+  a {
+    float: right;
+    background-color: white;
+  }
+  
+  input[type=submit] {
+    width: 50%;
+    background-color: #000000;
+    color: #08ffd1;
+    padding: 14px 20px;
+    margin: auto;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  input[type=submit]:hover {
+    background-color: #ffffff;
+  }
+  

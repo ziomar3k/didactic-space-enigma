@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Account Info</title>
+        <script src="{{url_for('static', filename='js/PLOP.js')}}"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/accset.css')}}">
+</head>
+<body>
+  <header class="headerleonard">
+    <a href='#'>
+      <img src='https://lh3.googleusercontent.com/drive-viewer/AITFw-ybRaLrYk-2Ihau1VS-nlmO98qyCExJ_tyVMUFSoJ3weuJxB6EGtOp6onKf6oSzROncTo79xB_rnotpaA-Q5bGzk0QFVA=s2560' alt='Official logo' width='75px'> 
+        <nav>
+            <ul>
+                <li><a href="{{ url_for ('valid') }}">Back to Main Page</a></li>
+            <!-- Add more list items as needed -->
+            </ul>
+        </nav>  
+      </header>
+    <center><h1>Attendance for {{ username }}<br>{{ percentage }}</h1></center>
+    <center><h2>Red: <=70%</h2></center>
+    <center><h3>Amber: 70-80%</h3></center>
+    <center><h4>Green: +80%</h4></center>
+    <h1>{{ percentage }}</h1>
+    <footer class="footer">
+        <div class="waves">
+          <div class="wave" id="wave1"></div>
+          <div class="wave" id="wave2"></div>
+          <div class="wave" id="wave3"></div>
+          <div class="wave" id="wave4"></div>
+        </div>
+        <ul class="menu">
+          <li class="menu__item"><a class="menu__link" href="{{ url_for('about') }}">About us</a></li>
+    
+        </ul>
+        <p>&copy;Template by Nadine Coehlo | All Rights Reserved</p>
+      </footer>
+      <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+      <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  </body>
+  
+</html>

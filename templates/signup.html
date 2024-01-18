@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LeonardCOM Sign-Up</title>
+  <script src="{{url_for('static', filename='js/script.js')}}"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/signup.css')}}">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+</head>
+
+<body>
+  <div class="cheese">
+    <div class="gouda">
+      <div class="swiss">
+        <a href='#'>
+        <center><img src='https://lh3.googleusercontent.com/drive-viewer/AITFw-ybRaLrYk-2Ihau1VS-nlmO98qyCExJ_tyVMUFSoJ3weuJxB6EGtOp6onKf6oSzROncTo79xB_rnotpaA-Q5bGzk0QFVA=s2560' alt='Official logo' width='500px' height='250px'></center>
+      </a>
+      <center><h1>Account Creation</h1></center>
+      <center><h2>It's quick and easy</h2></center>
+        <center><a href="https://www.whatismybrowser.com/guides/troubleshooting/website/cant-log-in">Can't login still?</a>
+      </h4>
+      </span>
+      </div>
+    </div>
+
+        <div class="feta">
+            {% if error %}
+            <p>{{ error }}</p>
+            {% endif %}
+          <form method="POST">
+              <h6>Sign Up</h6>
+              <div class="inputs">
+                  <input type="text" id="username" name="username" placeholder="Username.." required>
+                  <br>
+                      <input type="password" id="passwordinput-(showpassword)" name="password" placeholder="Password.." required>
+                      Show Password:<input class="widelookincheckbox" type="checkbox" onclick="passwordexpose()"><br>
+                      
+                  <input type="text" id="employee_reference" name="employee_reference" placeholder="Reference (provided by your company)..." required><br><br>
+                  Level:</br>
+                  <select id="level" name="level" required>
+                  <option value="Employee">Employee</option>
+                  </select>
+                  </div><br></br>
+                  <p>Are you a manager? <a href="{{ url_for('admin') }}">Click here.</a></p>
+              <br>
+              <input type="submit" value="Sign Up">

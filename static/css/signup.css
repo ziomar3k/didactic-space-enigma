@@ -1,0 +1,148 @@
+body {
+    background-image: url("https://i.pinimg.com/originals/09/7f/2a/097f2a268bd6cf5f2c7ca8a62b2c8d24.gif");
+    background-size: cover;
+    min-height: 100%;
+    color: white;
+    margin: 0;
+    padding: 0;
+    position:absolute;
+  }
+  
+  .cheese {
+      margin: 0 auto;
+      width: 80%;
+      background-color: #000000;
+      border-radius: 100px;
+      overflow: hidden;
+      display: flex;
+      flex: 1 1 100%;
+      align-items: stretch;
+      justify-content: space-between;
+      box-shadow: 0 0 20px 6px #FFFFFF;
+      margin-top: 100px;
+    }
+    @media (max-width: 980px) {
+      .cheese {
+        flex-flow: wrap;
+        text-align: center;
+        align-content: center;
+        align-items: center;
+      }
+    }
+    .cheese div {
+      height: auto;
+    }
+    .cheese .gouda {
+      color: #FFFFFF;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-image: url("https://i.pinimg.com/originals/09/7f/2a/097f2a268bd6cf5f2c7ca8a62b2c8d24.gif");
+    }
+    .cheese .gouda .swiss {
+      padding: 30px;
+      width: 100%;
+      height: 100%;
+      background: #00003Cad;
+      color: #FFFFFF;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+    h1 {
+      color: white;
+    }
+    h2 {
+      color: white;
+    }
+    h4 {
+      color: white
+    }
+    .cheese .gouda .swiss h1 {
+      font-size: 6.4vmax;
+      line-height: 1;
+      font-weight: 900;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      opacity: 7;
+    }
+    .cheese .gouda .swiss span p {
+      margin-top: 30px;
+      font-weight: 900;
+      color: white;
+    }
+    .cheese .gouda .swiss span a {
+      background: #FFFFFF;
+      color: #FFFFFF;
+      margin-top: 10px;
+      padding: 14px 50px;
+      border-radius: 100px;
+      display: inline-block;
+      box-shadow: 0 3px 6px 1px #FFFFFF;
+    }
+    .cheese .gouda .swiss span a:last-child {
+      background: #1dcaff;
+      margin-left: 30px;
+    }
+    .cheese .feta {
+      padding: 40px;
+      overflow: hidden;
+    }
+    @media (max-width: 980px) {
+      .cheese .feta {
+        width: 100%;
+      }
+    }
+    .cheese .feta h5 {
+      font-size: 6vmax;
+      line-height: 0;
+    }
+    .cheese .feta p {
+      font-size: 14px;
+      color: #FFFFFF;
+    }
+    .cheese .feta .inputs {
+      overflow: hidden;
+    }
+    .cheese .feta input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 25px;
+      font-size: 16px;
+      border: none;
+      outline: none;
+      border-bottom: 2px solid #FFFFFF;
+    }
+    .cheese .feta .remember-me--forget-password {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .cheese .feta .remember-me--forget-password input {
+      margin: 0;
+      margin-right: 7px;
+      width: auto;
+    }
+    .cheese .feta button {
+      float: right;
+      color: #fff;
+      font-size: 16px;
+      padding: 12px 35px;
+      border-radius: 50px;
+      display: inline-block;
+      border: 0;
+      outline: 0;
+      box-shadow: 0px 4px 20px 0px #49c628a6;
+      background-image: linear-gradient(135deg, #70F570 10%, #49C628 100%);
+    }
+  
+     .widelookincheckbox {
+       width: 5% !important;
+       transform: translate(20px, -15px)
+        }
+     .remember input[type="checkbox"] {
+      width: 5% !important;
+      transform: translate(165px, -12px);
+     }
+     .remember label {
+      transform: translate(-25px, 0px);
+     }
+  
